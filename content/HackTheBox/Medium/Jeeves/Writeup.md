@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-12-03T01:47:44.988Z
-modified: 2026-12-05T08:53:17.799Z
+modified: 2026-12-05T08:56:37.432Z
 ---
 
-Initial nmap Scan Data
+Initial nmap Scan Data:
 ```
 sudo nmap -sC -sV -Pn -oA nmap_scan 10.129.91.48
 ```
@@ -40,7 +40,7 @@ Host script results:
 ```
 
 
-It appears there is a web server on port 50000. There is no apparent redirect/landing page that it automatically sends me to when browsing to the address. 
+It appears there is a web server on port 50000. There is no apparent redirect/landing page that it automatically sends me to when browsing to the address.
 
 We will use gobuster to brute force for the next directory
 
