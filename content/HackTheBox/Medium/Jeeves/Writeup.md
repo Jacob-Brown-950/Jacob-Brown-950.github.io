@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-03T01:47:44.988Z
-modified: 2026-12-05T08:56:52.913Z
+modified: 2026-12-05T08:59:57.962Z
 ---
 
 Initial Nmap Scan:
@@ -63,7 +63,7 @@ Scrolling down on the next page, we can see that there is a "Build Step" that al
 
 ![Pasted image 20261203000626](<attachments/Pasted image 20261203000626.png>)
 
-After choosing the Windows batch command option, I setup a simple powershell revshell. 
+After choosing the Windows batch command option, I setup a simple PowerShell payload. 
 
 I applied the changes and saved the build step. I executed the payload with the "Build Now" option
 
