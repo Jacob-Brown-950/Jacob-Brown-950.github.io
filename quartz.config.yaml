@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: HackTheBox Writeups
+  pageTitle: HTB Writeups
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
