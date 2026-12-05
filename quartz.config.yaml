@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: HackTheBox Writeups
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -41,7 +41,7 @@ configuration:
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
   links:
-    markdownLinkResolution: relative
+    markdownLinkResolution: absolute
   contentIndex:
     enableSiteMap: true
     enableRSS: true
