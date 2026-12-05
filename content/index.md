@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+publish: true
+title: Writeups
+created: 2026-12-05T01:34:46.325Z
+modified: 2026-12-05T01:35:57.295Z
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Writeups for retired Hack The Box machines, documenting my methodology from recon to root while I train for the CPTS.
