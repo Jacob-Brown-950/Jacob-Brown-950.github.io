@@ -1,8 +1,8 @@
 ---
 publish: true
-title: Overview
-created: 2026-12-05T01:53:24.212Z
-modified: 2026-12-05T04:52:00.581Z
+title: Index
+created: 2026-12-05T05:47:24.956Z
+modified: 2026-12-05T06:13:37.146Z
 ---
 
-These are writeups for retired Hack The Box machines. I'm documenting my methodology from through the various retired boxes I compromise while I train for the CPTS.
+Writeups for retired Hack The Box machines, documenting my methodology from recon to root while I train for the CPTS.
