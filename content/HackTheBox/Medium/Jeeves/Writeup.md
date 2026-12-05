@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-12-03T01:47:44.988Z
-modified: 2026-12-05T08:56:37.432Z
+modified: 2026-12-05T08:56:52.913Z
 ---
 
-Initial nmap Scan Data:
+Initial Nmap Scan:
 ```
 sudo nmap -sC -sV -Pn -oA nmap_scan 10.129.91.48
 ```
