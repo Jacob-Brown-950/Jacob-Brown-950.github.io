@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-07T00:56:08.160Z
-modified: 2026-12-09T01:47:57.451Z
+modified: 2026-12-09T03:13:53.798Z
 ---
 
 Initial Nmap Scan:
@@ -47,7 +47,7 @@ Attempting to try the same thing by "going back" a directory, it looks like ther
 
 After attempting various path traversal methods, we discover it was simply filtering "../"
 
-We bypassed this filter by doubling the characters "....//"
+We bypassed this filter by doubling the characters "....//" 
 
 ![1223](<attachments/Pasted image 20261206221551.png>)
 
