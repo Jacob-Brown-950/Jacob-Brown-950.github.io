@@ -1,9 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T23:29:02.924Z
-modified: 2026-12-13T23:25:28.063Z
+modified: 2026-12-13T23:26:17.018Z
 ---
-
 
 Initial Nmap Scan:
 ```
