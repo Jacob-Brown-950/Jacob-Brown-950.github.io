@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-10T23:29:02.924Z
-modified: 2026-12-13T23:26:17.018Z
+modified: 2026-12-15T03:18:07.141Z
 ---
 
 Initial Nmap Scan:
@@ -149,7 +149,7 @@ bloodyad --host 10.129.232.167 -d tombwatcher.htb -u sam -p 'NewP@ssw0rd2022' ad
 ```
 
 (Screenshot of the sequence real time)
-![](<attachments/Pasted image 20261212145055.png>)
+![](<attachments/Pasted image 20261214221806.png>)
 
 Since we also retrieved John's NT Hash, we were able to remote in using the WinRM service to obtain his user flag.
 
