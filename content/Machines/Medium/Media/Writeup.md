@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-16T03:33:13.015Z
-modified: 2026-12-18T06:50:59.268Z
+modified: 2026-12-18T06:52:17.352Z
 ---
 
 Initial Nmap Scan:
@@ -58,9 +58,9 @@ After doing a couple arbitrary media files, .asx worked for us.
 
 ![](<attachments/Pasted image 20261216225637.png>)
 
-This allows us to retrieve the has for the user "enox"
+This allows us to retrieve the hash for the user "enox"
 
-Loading this into a file and cracking the hash with john gives us the password:
+Loading this into a file and cracking the hash with john gives us the password.
 ![](<attachments/Pasted image 20261216225809.png>)
 
 Going back to our port scan earlier, we noticed RDP and SSH are both open. We will pry at both of those with the new credentials we retrieved. 
