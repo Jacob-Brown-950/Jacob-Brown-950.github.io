@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-16T03:33:13.015Z
-modified: 2026-12-18T06:52:17.352Z
+modified: 2026-12-18T06:53:29.837Z
 ---
 
 Initial Nmap Scan:
@@ -71,13 +71,14 @@ We had no luck authenticating over RDP, but SSH works:
 This gets us our first flag: 
 ![490](<attachments/Pasted image 20261216230155.png>)
 
-In the Documents folder we find an interesting Powershell script
+In the Documents folder we find an interesting Powershell script.
 ![](<attachments/Pasted image 20261216232947.png>)
+It turns out this is just the script that opens our uploaded file.
 
 After enumerating the device, we discover the directory where our content is uploaded:
 ![](<attachments/Pasted image 20261217191305.png>)
 
-We also notice that an algorithm seems to be changing the name of our file. My instinct leans towards an MD5 hash.
+We also notice that an algorithm seems to be generating a folder for our file. My instinct leans towards an MD5 hash.
 
 We see under C:\xampp\htdocs the index.php file. It contains a piece of code to validate our findings:
 ![](<attachments/Pasted image 20261217200856.png>)
