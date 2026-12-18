@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-16T03:33:13.015Z
-modified: 2026-12-18T06:49:57.231Z
+modified: 2026-12-18T06:50:59.268Z
 ---
 
 Initial Nmap Scan:
@@ -132,7 +132,7 @@ During my initial enumeration on the new account, this privilege stood out to me
 ![](<attachments/Pasted image 20261217203022.png>)
 
 Reading the following article: https://www.hackingarticles.in/windows-privilege-escalation-setcbprivilege/
-It appears we can impersonate any account on the system, including NT AUTHORITY\SYSTEM". 
+It appears we can impersonate any account on the system, including "NT AUTHORITY\SYSTEM". 
 
 Now you may notice the privilege is disabled. We have a handy tool for quickly enabling this:https://github.com/fashionproof/EnableAllTokenPrivs/blob/master/EnableAllTokenPrivs.ps1
 
