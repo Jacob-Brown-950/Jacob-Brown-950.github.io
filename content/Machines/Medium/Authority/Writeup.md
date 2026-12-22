@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-19T22:57:56.279Z
-modified: 2026-12-22T00:31:28.788Z
+modified: 2026-12-22T00:32:52.138Z
 ---
 
 Initial Nmap Scan:
@@ -63,7 +63,7 @@ Service Info: Host: AUTHORITY; OS: Windows; CPE: cpe:/o:microsoft:windows
 
 ```
 
-A lot of interesting services here. I'll start with some anonymous authentication to SMB, which is usually the first thing I like to look at. 
+A lot of interesting services here. I'll start with some anonymous authentication to SMB, which is usually the first thing I like to look at.
 
 ```
 nxc smb 10.129.229.56 -u 'anonymous' -p '' --shares
