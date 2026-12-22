@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-19T22:57:56.279Z
-modified: 2026-12-22T00:32:52.138Z
+modified: 2026-12-22T00:34:44.773Z
 ---
 
 Initial Nmap Scan:
@@ -172,7 +172,7 @@ certipy-ad req -u 'svc_ldap' -p 'lDaP_<SNIP>' -dc-ip 10.129.229.56 -target 'auth
 [-] Got error while requesting certificate: code: 0x80094012 - CERTSRV_E_TEMPLATE_DENIED - The permissions on the certificate template do not allow the current user to enroll for this type of certificate.
 ```
 
-Digging through the certipy output more, I noticed that we'll have to abuse this with an actual machine account since we are not Enterprise or Domain Admins just yet:
+Digging through the certipy output more, I noticed that we'll have to abuse this with an actual machine account since we are obviously not Enterprise or Domain Admins just yet, which are the only other groups that have rights to it.
 ![](<attachments/Pasted image 20261221190927.png>)
 
 So I test if we can just create one ourselves
