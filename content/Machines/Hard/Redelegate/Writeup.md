@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-30T23:31:53.456Z
+modified: 2026-12-30T23:44:14.778Z
 ---
 
 Initial Nmap Scan:
@@ -108,7 +108,7 @@ Entering the password and seeing the info, I decide to export it all to a CSV to
 
 ![](<attachments/Pasted image 20261229175445.png>)
 
-It appears we have came across valuable information, which I will add all these entries to my userlist/passlist, then of course, see if any of these credentials can get us somewhere!
+It appears we have came across valuable information, which I will add all these entries to my userlist/passlist, then of course, see if any of these credentials can get us somewhere.
 
 ```
 impacket-mssqlclient "redelegate.vl"/"SQLGuest":"<Password>"@10.129.234.50
