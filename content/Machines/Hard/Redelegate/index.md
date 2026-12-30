@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-30T23:30:36.073Z
+modified: 2026-12-30T23:31:53.456Z
 ---
 
 Initial Nmap Scan:
@@ -63,7 +63,6 @@ ftp -p 10.129.234.50 21
 ```
 
 Using the name "Anonymous" when asked and no password when prompted.
-
 ```
 binary
 mget *
