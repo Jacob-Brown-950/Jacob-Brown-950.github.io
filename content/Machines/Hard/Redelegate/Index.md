@@ -1,8 +1,8 @@
 ---
 publish: true
-title: Writeup
+title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T00:04:57.938Z
+modified: 2026-12-31T00:09:47.541Z
 ---
 
 Initial Nmap Scan:
