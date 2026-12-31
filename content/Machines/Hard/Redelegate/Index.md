@@ -2,7 +2,7 @@
 publish: true
 title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T01:14:14.822Z
+modified: 2026-12-31T01:14:36.966Z
 ---
 
 Initial Nmap Scan:
@@ -182,7 +182,7 @@ evil-winrm -i 10.129.234.50 -u 'helen.frost' -p 'NewPassword123!'
 
 ![](<attachments/Pasted image 20261229200706.png>)
 
-Which it looks like we do. Next, we're going to want to take a closer look at the attack path we saw earlier. It is the reason I chose Helen.Frost's account. It looks like we are going to be able to perform a Resource-Based Constrained Delegation attack. 
+Next, we're going to want to take a closer look at the attack path we saw earlier. It is the reason I chose Helen.Frost's account. It looks like we are going to be able to perform a Resource-Based Constrained Delegation attack. 
 
 to quickly find the IP of FS01, we query the server:
 ```
