@@ -2,7 +2,7 @@
 publish: true
 title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T00:09:47.541Z
+modified: 2026-12-31T01:14:14.822Z
 ---
 
 Initial Nmap Scan:
@@ -163,7 +163,7 @@ netexec ldap 'redelegate.vl' -u 'Marie.Curie' -p '<Password>' --bloodhound --col
 After uploading the data from our collector to our bloodhound instance, it appears we got a fantastic find. Our user is apart of the HELPDESK group which can reset the password of various users:
 ![](<attachments/Pasted image 20261229195238.png>)
 
-For the sake of efficiency, I want to abuse the user which will lead me further towards escalation. In this case, Helen.Frost seems to be the user with meaningful privileges, as she is apart of the "IT" group and has genericall permissions over FS01.REDELEGAT.VL
+For the sake of efficiency, I want to abuse the user which will lead me further towards escalation. In this case, Helen.Frost seems to be the user with meaningful privileges, as she is apart of the "IT" group and has 'GenericAll' permissions over FS01.REDELEGAT.VL
 
 ![](<attachments/Pasted image 20261229195540.png>)
 
