@@ -1,7 +1,8 @@
 ---
 publish: true
+title: Writeup
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-30T23:44:14.778Z
+modified: 2026-12-31T00:04:57.938Z
 ---
 
 Initial Nmap Scan:
