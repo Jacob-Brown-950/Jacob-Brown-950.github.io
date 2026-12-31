@@ -1,8 +1,11 @@
 ---
 publish: true
+title: Pov
 created: 2026-12-07T00:56:08.160Z
-modified: 2026-12-31T00:10:45.332Z
+modified: 2026-12-31T05:16:02.802Z
 ---
+
+![](<attachments/Pasted image 20261231001447.png>)
 
 Initial Nmap Scan:
 ```

@@ -2,8 +2,10 @@
 publish: true
 title: Media
 created: 2026-12-16T03:33:13.015Z
-modified: 2026-12-31T00:10:36.899Z
+modified: 2026-12-31T05:16:01.348Z
 ---
+
+![](<attachments/Pasted image 20261231001437.png>)
 
 Initial Nmap Scan:
 ```

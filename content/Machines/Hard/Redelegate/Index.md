@@ -2,8 +2,10 @@
 publish: true
 title: Redelegate
 created: 2026-12-28T23:02:25.211Z
-modified: 2026-12-31T01:16:22.371Z
+modified: 2026-12-31T05:15:50.292Z
 ---
+
+![](<attachments/Pasted image 20261231001537.png>)
 
 Initial Nmap Scan:
 ```

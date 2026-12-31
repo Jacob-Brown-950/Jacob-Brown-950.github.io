@@ -2,10 +2,11 @@
 publish: true
 title: Authority
 created: 2026-12-19T22:57:56.279Z
-modified: 2026-12-31T05:11:59.457Z
+modified: 2026-12-31T05:15:55.382Z
 ---
 
 ![](<attachments/Pasted image 20261231001157.png>)
+
 Initial Nmap Scan:
 ```
 sudo nmap -sC -sV -Pn -oA nmap_scan 10.129.229.56

@@ -2,8 +2,10 @@
 publish: true
 title: Jeeves
 created: 2026-12-03T01:47:44.988Z
-modified: 2026-12-31T00:10:32.249Z
+modified: 2026-12-31T05:15:59.638Z
 ---
+
+![](<attachments/Pasted image 20261231001419.png>)
 
 Initial Nmap Scan:
 ```

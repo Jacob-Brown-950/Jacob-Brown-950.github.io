@@ -2,8 +2,10 @@
 publish: true
 title: TombWatcher
 created: 2026-12-10T23:29:02.924Z
-modified: 2026-12-31T00:10:53.610Z
+modified: 2026-12-31T05:16:05.515Z
 ---
+
+![](<attachments/Pasted image 20261231001500.png>)
 
 Initial Nmap Scan:
 ```

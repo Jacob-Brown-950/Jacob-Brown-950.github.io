@@ -2,8 +2,10 @@
 publish: true
 title: Craft
 created: 2026-12-22T22:30:29.576Z
-modified: 2026-12-31T00:10:24.672Z
+modified: 2026-12-31T05:15:57.051Z
 ---
+
+![](<attachments/Pasted image 20261231001404.png>)
 
 Initial Nmap Scan:
 ```
